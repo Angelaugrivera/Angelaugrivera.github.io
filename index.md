@@ -8,12 +8,6 @@ My GitHub page is http://github.com/Angelaugrivera.
 
 ### CPSC 120
 
-* Lab 6
-
-    Lab 6, part 2 was a favorite because I was always curious about how the
-    game Blackjack works. I was able to write functions for the first time
-    that calculate the correct value of a Blackjack hand no matter how many
-    Aces were dealt.
 * Lab 1
     
     Lab 1 might seem like a weird pick and I agree it is pretty weird, but this lab is my favorite because it helped me complete this assignment. My borrowed laptop broke down and this lab helped me through the steps to lead me here to the lab. I learned how to install Ubuntu and link Github to my laptop.
